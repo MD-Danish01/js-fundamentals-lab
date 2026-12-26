@@ -75,7 +75,7 @@ console.log(reverseArray(nums))
 
 function reverseArrayInPlace(list) {
     let start = 0, end = list.length - 1;
-    for (let i = start; i < Math.floor(end / 2); i++) {
+    for (let i = start; i <= Math.floor(end / 2); i++) {
         let temp = list[i];
         list[i] = list[end - i];
         list[end - i] = temp;
